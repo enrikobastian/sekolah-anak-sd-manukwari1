@@ -1,431 +1,260 @@
-# Faucet 11
+# Faucet 11 - Detail
 
-**218 / 1000** wallet sudah claim (21.8%)
+```
+Total   : 1000 wallet
+Sukses  : 243
+Sisa    : 757
+Progress: [████░░░░░░░░░░░░░░░░] 24.3%
+```
 
-## Wallet Sukses
+## Daftar Wallet Sukses
 
-| # | Nama | Alamat | Saldo |
-|:---:|:---|:---|:---:|
-| 1 | `adipatiluhur` | `?` | - |
-| 2 | `adipatimahkota` | `?` | - |
-| 3 | `adipatimulia` | `?` | - |
-| 4 | `adityakomodo` | `?` | - |
-| 5 | `adlerbecker` | `?` | - |
-| 6 | `adlerblickbrand` | `?` | - |
-| 7 | `adlerblickzimmermann` | `?` | - |
-| 8 | `aidenchiefs40` | `?` | - |
-| 9 | `anita19xenia` | `?` | - |
-| 10 | `anoadewatapengawal` | `?` | - |
-| 11 | `antarejapengawal` | `?` | - |
-| 12 | `apexyeoh` | `?` | - |
-| 13 | `ariefhidayatdb` | `?` | - |
-| 14 | `arifsaputra61` | `?` | - |
-| 15 | `arjunapersada` | `?` | - |
-| 16 | `aubreypanther` | `?` | - |
-| 17 | `aurorasejahtera` | `?` | - |
-| 18 | `ayu13santoso` | `?` | - |
-| 19 | `ayusaputra` | `?` | - |
-| 20 | `badakkencanaperisai` | `?` | - |
-| 21 | `bantengwiraksatria` | `?` | - |
-| 22 | `bayernida` | `?` | - |
-| 23 | `bayukomodo` | `?` | - |
-| 24 | `beaconng` | `?` | - |
-| 25 | `beschuetzerbecker` | `?` | - |
-| 26 | `beschuetzerneumann` | `?` | - |
-| 27 | `blakeparker` | `?` | - |
-| 28 | `bonjolpengawal` | `?` | - |
-| 29 | `botschafterbrand` | `?` | - |
-| 30 | `budi39kurniawan` | `?` | - |
-| 31 | `buyasinggasana` | `?` | - |
-| 32 | `captainbriggs` | `?` | - |
-| 33 | `cendrawasihsaktyluhur` | `?` | - |
-| 34 | `championthornton` | `?` | - |
-| 35 | `changigoh` | `?` | - |
-| 36 | `changiharmoni` | `?` | - |
-| 37 | `citragaruda` | `?` | - |
-| 38 | `clarencebishan` | `?` | - |
-| 39 | `colonelporter` | `?` | - |
-| 40 | `commandercrawford` | `?` | - |
-| 41 | `commandermakmur` | `?` | - |
-| 42 | `commanderwawasan` | `?` | - |
-| 43 | `cooperfalconf0` | `?` | - |
-| 44 | `crestbestari` | `?` | - |
-| 45 | `cutnyakabadi` | `?` | - |
-| 46 | `cutnyakperkasa` | `?` | - |
-| 47 | `darrenwoodlands` | `?` | - |
-| 48 | `declanbronco05` | `?` | - |
-| 49 | `deltacipta` | `5GqCj17r...ffZDYP` | - |
-| 50 | `deltasakti` | `5HP1nCmu...YsdsaQ` | - |
-| 51 | `dewantaraksatria` | `?` | - |
-| 52 | `directorutama` | `?` | - |
-| 53 | `direktorneumann` | `?` | - |
-| 54 | `dortmundjakob` | `?` | - |
-| 55 | `eaglebestari` | `?` | - |
-| 56 | `eaglechapman` | `?` | - |
-| 57 | `eaglegoh` | `?` | - |
-| 58 | `easton63hawaii` | `?` | - |
-| 59 | `elangperkasamahkota` | `?` | - |
-| 60 | `eliteabadi` | `?` | - |
-| 61 | `elitebestari` | `?` | - |
-| 62 | `emily47dallas` | `?` | - |
-| 63 | `emma19bayern` | `?` | - |
-| 64 | `entdeckerbrand` | `?` | - |
-| 65 | `erdbeereniklas` | `?` | - |
-| 66 | `evelynalaska` | `?` | - |
-| 67 | `falconcahaya` | `?` | - |
-| 68 | `falconchapman` | `?` | - |
-| 69 | `falconmakmur` | `?` | - |
-| 70 | `falconmercer` | `?` | - |
-| 71 | `falconporter` | `?` | - |
-| 72 | `falconthornton` | `?` | - |
-| 73 | `falkefischer` | `?` | - |
-| 74 | `feuermueller` | `?` | - |
-| 75 | `feuerschmidt` | `?` | - |
-| 76 | `finnaudi` | `?` | - |
-| 77 | `forschermeier` | `?` | - |
-| 78 | `founderong` | `?` | - |
-| 79 | `franziskawolf47` | `?` | - |
-| 80 | `freiburgjan` | `?` | - |
-| 81 | `gabriel64apple` | `?` | - |
-| 82 | `gatotkacasinggasana` | `?` | - |
-| 83 | `generalsutton` | `?` | - |
-| 84 | `habichtbaron` | `?` | - |
-| 85 | `habichtritter` | `?` | - |
-| 86 | `haris99avanza` | `?` | - |
-| 87 | `hueterzimmermann` | `?` | - |
-| 88 | `huntermanhattan97` | `?` | - |
-| 89 | `indra11durian` | `?` | - |
-| 90 | `isaaccampbell` | `?` | - |
-| 91 | `jacksoncampbell20` | `?` | - |
-| 92 | `jakobbayern26` | `?` | - |
-| 93 | `jonaskonig92` | `?` | - |
-| 94 | `juliankranji23` | `?` | - |
-| 95 | `junhaoyow` | `?` | - |
-| 96 | `justiceprescott` | `?` | - |
-| 97 | `justicethornton` | `?` | - |
-| 98 | `kainovena` | `?` | - |
-| 99 | `kaisersbauer` | `?` | - |
-| 100 | `kaiserskoenig` | `?` | - |
-| 101 | `katharinaweber56` | `?` | - |
-| 102 | `keppelmerdeka` | `?` | - |
-| 103 | `keppelng` | `?` | - |
-| 104 | `kijangkencanadigdaya` | `?` | - |
-| 105 | `kijangkencanapembina` | `?` | - |
-| 106 | `konignele` | `?` | - |
-| 107 | `kresnaabadi` | `?` | - |
-| 108 | `kuehnweber` | `?` | - |
-| 109 | `kuppeschroeder` | `?` | - |
-| 110 | `lioncitysejahtera` | `?` | - |
-| 111 | `lucasalaska` | `?` | - |
-| 112 | `maramisluhur` | `?` | - |
-| 113 | `maramispedang` | `?` | - |
-| 114 | `marcus38merlion` | `?` | - |
-| 115 | `mariaopel` | `?` | - |
-| 116 | `marshalporter` | `?` | - |
-| 117 | `merlionwawasan` | `?` | - |
-| 118 | `mingdurianbf` | `?` | - |
-| 119 | `ministergoh` | `?` | - |
-| 120 | `mochtarlubisperkasa` | `?` | - |
-| 121 | `mochtarlubisperwira` | `?` | - |
-| 122 | `nexuskhoo` | `?` | - |
-| 123 | `nexusyeoh` | `?` | - |
-| 124 | `novenaalyssa` | `?` | - |
-| 125 | `oliviacampbell` | `?` | - |
-| 126 | `orionwawasan` | `?` | - |
-| 127 | `patriotcrawford` | `?` | - |
-| 128 | `patriotrhodes` | `?` | - |
-| 129 | `paul40munchen` | `?` | - |
-| 130 | `pfeilbrand` | `?` | - |
-| 131 | `phoenixcemerlang` | `?` | - |
-| 132 | `pinnaclepierce` | `?` | - |
-| 133 | `pioneerharding` | `?` | - |
-| 134 | `pioneersentosa` | `?` | - |
-| 135 | `pioneersinclair` | `?` | - |
-| 136 | `pioneerteo` | `?` | - |
-| 137 | `polarisbestari` | `?` | - |
-| 138 | `rachel34kranji` | `?` | - |
-| 139 | `rangerbradford` | `?` | - |
-| 140 | `rendrapersada` | `?` | - |
-| 141 | `rimbacahaya` | `5FSwXJWT...tQeBLG` | - |
-| 142 | `rimbamerdeka` | `5Hjk1Pus...pCB41x` | - |
-| 143 | `ritterneumann` | `?` | - |
-| 144 | `savanakokoh` | `5Eyzkp9E...cNi5EE` | - |
-| 145 | `savanaperwira` | `5DdR6oYb...k4F1Ut` | - |
-| 146 | `savanaprima` | `5FKq4Cc2...3Qeu8t` | - |
-| 147 | `scheitelkaiser` | `?` | - |
-| 148 | `seankmarina79` | `?` | - |
-| 149 | `sebastianhirsch72` | `?` | - |
-| 150 | `sentinelprescott` | `?` | - |
-| 151 | `septiankurniawan` | `?` | - |
-| 152 | `sigmamakmur` | `?` | - |
-| 153 | `silveradomason` | `?` | - |
-| 154 | `singacheng` | `?` | - |
-| 155 | `singajaya` | `?` | - |
-| 156 | `soekarnoberdaulat` | `?` | - |
-| 157 | `soekarnomerdeka` | `?` | - |
-| 158 | `souveraenwagner` | `?` | - |
-| 159 | `sovereignlee` | `?` | - |
-| 160 | `spitzebrand` | `?` | - |
-| 161 | `starkschroeder` | `?` | - |
-| 162 | `striderprescott` | `?` | - |
-| 163 | `sturmfischer` | `?` | - |
-| 164 | `sturmherzog` | `?` | - |
-| 165 | `sudirmanperisai` | `?` | - |
-| 166 | `summitong` | `?` | - |
-| 167 | `sutomoagung` | `?` | - |
-| 168 | `sutomogemilang` | `?` | - |
-| 169 | `tapferschwarz` | `?` | - |
-| 170 | `terataijaya` | `5CVNo5cC...9ZVNVE` | - |
-| 171 | `terataiperwira` | `5DvoxYAw...K2vG1H` | - |
-| 172 | `tim18apfel` | `5DAWERMi...AjoTx2` | - |
-| 173 | `titanng` | `5HRTkAWM...4azkf2` | - |
-| 174 | `tri15persib` | `5ESZuhXp...HmoPUr` | - |
-| 175 | `tulipberjaya` | `5DoKtoom...wwsV7D` | - |
-| 176 | `tulipindah` | `5GWoKcA8...usDvN3` | - |
-| 177 | `tulipmustika` | `5G9SWKwY...AzaQLo` | - |
-| 178 | `tumenggungdelima` | `5GEJQqrR...UE2ePN` | - |
-| 179 | `tundramandiri` | `5GxFcUyQ...PYwKLm` | - |
-| 180 | `tylerwarriors` | `5EPFRMj7...g8A9fA` | - |
-| 181 | `valorwarren` | `5CskQMqJ...scGvef` | - |
-| 182 | `vanguardbishop` | `5HmoPf9a...fCn1ar` | - |
-| 183 | `vanguardfoster` | `5CyK2UXt...MeMzyi` | - |
-| 184 | `vanguardhollis` | `5HHm7pph...NmSizJ` | - |
-| 185 | `vanguardjaya` | `5CLR5qjR...Z1PMZg` | - |
-| 186 | `verteidigerbecker` | `5Ee1pQxt...qHwV55` | - |
-| 187 | `verteidigerschmidt` | `5D1AjnVx...CjGK2u` | - |
-| 188 | `victorialakers` | `5C6xrr4t...mreHXA` | - |
-| 189 | `victoriapatriots13` | `5GRMEcnA...f9mexv` | - |
-| 190 | `vincent12berlin` | `5EfESQMT...gKgro9` | - |
-| 191 | `voyagerbishop` | `5EZ81UDQ...gyAeyL` | - |
-| 192 | `voyagerchapman` | `5DYnBnmW...vuNe6A` | - |
-| 193 | `voyagerfletcher` | `5Dfbxd8G...3DGXsx` | - |
-| 194 | `waechterlang` | `5FNyxDeV...qU5gTS` | - |
-| 195 | `wahidgemilang` | `5DNGbYir...mWdh27` | - |
-| 196 | `wahidperwira` | `5CrF71Th...8ZjebS` | - |
-| 197 | `waletcahaya` | `5Ekfo829...AbkcMS` | - |
-| 198 | `waletkesuma` | `5GeZqZ3g...uK7kw2` | - |
-| 199 | `wardenmorrison` | `5Fqk7x1e...Lj4eVu` | - |
-| 200 | `wardensinclair` | `5FSSuL5k...iWxVTf` | - |
-| 201 | `warriorsnora` | `5GZXUSM9...ZBAqeP` | - |
-| 202 | `wawan24innova` | `5CVEXqFu...gbsYQb` | - |
-| 203 | `wijayabayu` | `5GVQVNmp...ESiJu1` | - |
-| 204 | `wisanggeniberdaulat` | `5FSg5fn9...eYJYK7` | - |
-| 205 | `wisanggeniberjaya` | `5FR4wmpX...7iudNn` | - |
-| 206 | `wisanggenicahaya` | `5E29Wbwi...RQR75f` | - |
-| 207 | `wisanggenipengawal` | `5GhRdits...Qj3Lc5` | - |
-| 208 | `wisanggenisakti` | `5H94rKFq...QMKrDH` | - |
-| 209 | `wisanggenisatria` | `5ENntnuM...d7b22F` | - |
-| 210 | `xeniarizky` | `5DCTQZ7S...br6XoT` | - |
-| 211 | `yoga82baliunited` | `5EGTAVTr...LBxVD2` | - |
-| 212 | `yudistiraagung` | `5CoSzhRU...HYJEmt` | - |
-| 213 | `yuorchard45` | `5DkDVLAP...Kf12UF` | - |
-| 214 | `yutoh32` | `5CAfnuzH...M81s31` | - |
-| 215 | `zenithfletcher` | `5ETTbUNK...tWShBj` | - |
-| 216 | `zenithharmoni` | `5FZm6Jws...N1hxaL` | - |
-| 217 | `zenithmegah` | `5HEXdFHg...xZyfbe` | - |
-| 218 | `zihao26tan` | `5CmL2Sj2...w8YYRb` | - |
+| No | Nama | Alamat Lengkap | Saldo | Jam Claim | Durasi | TX |
+|---:|:---|:---|:---:|:---|:---:|:---|
+| 1 | `adipatiluhur` | `?` | - | 2026-12-17 19:36:17 | 5m13s | `0x15f9cb2a23efb8be...` |
+| 2 | `adipatimahkota` | `?` | - | 2026-12-17 20:24:57 | 6m43s | `0x34ebd512361035e5...` |
+| 3 | `adipatimulia` | `?` | - | 2026-12-17 19:11:20 | 1m53s | `0xd78fdd302baf500d...` |
+| 4 | `adityakomodo` | `?` | - | 2026-12-17 19:17:20 | 3m10s | `0x921c107fcba5c791...` |
+| 5 | `adlerbecker` | `?` | - | 2026-12-17 18:43:16 | 1m53s | `0xa51b2ec3d64a9a3e...` |
+| 6 | `adlerblickbrand` | `?` | - | 2026-12-17 19:49:36 | 12m25s | `0x4193f4ca55e305e0...` |
+| 7 | `adlerblickzimmermann` | `?` | - | 2026-12-17 18:39:54 | 1m26s | `0x29887499e92a7ea3...` |
+| 8 | `aidenchiefs40` | `?` | - | 2026-12-17 18:52:31 | 13m0s | `0x7c9d26e8ca5a9ff1...` |
+| 9 | `anita19xenia` | `?` | - | 2026-12-17 19:20:45 | 41m58s | `0xd85b2bda03440d46...` |
+| 10 | `anoadewatapengawal` | `?` | - | 2026-12-17 21:16:17 | 24m40s | `0xd12a32819b0f2be2...` |
+| 11 | `antarejapengawal` | `?` | - | 2026-12-17 20:00:43 | 13m6s | `0x903586a9a306e2e2...` |
+| 12 | `apexyeoh` | `?` | - | 2026-12-17 20:57:00 | 70m30s | `0x2d6e53844e5d6c54...` |
+| 13 | `ariefhidayatdb` | `?` | - | 2026-12-17 20:17:31 | 2m1s | `0xa1155f42c11593ad...` |
+| 14 | `arifsaputra61` | `?` | - | 2026-12-17 18:56:00 | 6m47s | `0x874f93e254626daf...` |
+| 15 | `arjunapersada` | `?` | - | 2026-12-17 19:36:58 | 13m30s | `0xd9467e02f6c1340c...` |
+| 16 | `aubreypanther` | `?` | - | 2026-12-17 19:35:58 | 4m50s | `0xbed9465bea788302...` |
+| 17 | `aurorasejahtera` | `?` | - | 2026-12-17 19:18:57 | 2m14s | `0x95f06da448db48e2...` |
+| 18 | `ayu13santoso` | `?` | - | 2026-12-17 20:26:34 | 5m9s | `0x02e2af87a2d4794e...` |
+| 19 | `ayusaputra` | `?` | - | 2026-12-17 20:43:49 | 12m4s | `0xe2d598dae2f960f1...` |
+| 20 | `badakkencanaperisai` | `?` | - | 2026-12-17 20:48:21 | 31m46s | `0xc97a932f3b048f6b...` |
+| 21 | `bantengwiraksatria` | `?` | - | 2026-12-17 19:35:51 | 6m7s | `0x616c779f89e831b2...` |
+| 22 | `bayernida` | `?` | - | 2026-12-17 18:57:37 | 18m59s | `0x9d7a0e2f71b653a2...` |
+| 23 | `bayukomodo` | `?` | - | 2026-12-17 19:15:04 | 35m25s | `0xb58decbecaf25e25...` |
+| 24 | `beaconng` | `?` | - | 2026-12-17 19:19:41 | 1m0s | `0x5e1571251c031265...` |
+| 25 | `beschuetzerbecker` | `?` | - | 2026-12-17 20:45:00 | 37m18s | `0x0cd4895cf3b45467...` |
+| 26 | `beschuetzerneumann` | `?` | - | 2026-12-17 19:07:20 | 6m59s | `0x810e7a256e9f7e02...` |
+| 27 | `blakeparker` | `?` | - | 2026-12-17 20:55:36 | 12m53s | `0xcc6dd9903343eb27...` |
+| 28 | `bonjolpengawal` | `?` | - | 2026-12-17 21:40:04 | 41m3s | `0xe3be82284f5fe9ad...` |
+| 29 | `botschafterbrand` | `?` | - | 2026-12-17 18:43:24 | 4m22s | `0x0d0fe3192750bc43...` |
+| 30 | `budi39kurniawan` | `?` | - | 2026-12-17 19:47:24 | 7m54s | `0xfb625d52ff77f014...` |
+| 31 | `buyasinggasana` | `?` | - | 2026-12-17 21:26:00 | 44m11s | `0x1368851947d0dfc0...` |
+| 32 | `captainbriggs` | `?` | - | 2026-12-17 19:23:34 | 45m16s | `0xfaae855ee48fa170...` |
+| 33 | `cendrawasihsaktyluhur` | `?` | - | 2026-12-17 18:43:06 | 2m38s | `0xefa92f74c2ebb56e...` |
+| 34 | `championthornton` | `?` | - | 2026-12-17 19:24:46 | 1m34s | `0x2d31ffea54937256...` |
+| 35 | `changigoh` | `?` | - | 2026-12-17 19:08:27 | 5m20s | `0xc6deb3589e13ff85...` |
+| 36 | `changiharmoni` | `?` | - | 2026-12-17 18:25:07 | 9m50s | `0x69219a906218279b...` |
+| 37 | `citragaruda` | `?` | - | 2026-12-17 19:36:48 | 45m29s | `0x87e6cbdd803e51bb...` |
+| 38 | `clarencebishan` | `?` | - | 2026-12-17 18:36:40 | 5m57s | `0x25511960d237426c...` |
+| 39 | `colonelporter` | `?` | - | 2026-12-17 19:08:04 | 9m23s | `0x72426ef6c43468e3...` |
+| 40 | `commandercrawford` | `?` | - | 2026-12-17 19:27:21 | 15m49s | `0xb0f964f66d73261d...` |
+| 41 | `commandermakmur` | `?` | - | 2026-12-17 20:58:50 | 49m25s | `0xf89e26a7a9717de6...` |
+| 42 | `commanderwawasan` | `?` | - | 2026-12-17 20:36:06 | 16m51s | `0x5a0fba6a749bd719...` |
+| 43 | `cooperfalconf0` | `?` | - | 2026-12-17 19:31:39 | 11m46s | `0x4150225a9d1ea482...` |
+| 44 | `crestbestari` | `?` | - | 2026-12-17 20:17:43 | 10m25s | `0x33a51507e47f3cf7...` |
+| 45 | `cutnyakabadi` | `?` | - | 2026-12-17 20:09:13 | 0m35s | `0x46160107f550a925...` |
+| 46 | `cutnyakperkasa` | `?` | - | 2026-12-17 19:30:52 | 4m47s | `0xab2f309832f307eb...` |
+| 47 | `darrenwoodlands` | `?` | - | 2026-12-17 19:04:25 | 1m56s | `0xb7186a1693143e1f...` |
+| 48 | `declanbronco05` | `?` | - | 2026-12-17 19:18:28 | 0m56s | `0x58fabb8731ffc99c...` |
+| 49 | `deltacahaya` | `5GDqp2yHebAUosUaDakAuUwRViYQU8XoPcYJY1D4JjbhnRhp` | - | 2026-12-18 17:00:20 | 2m27s | `0xe5bdc5dcaf8be122...` |
+| 50 | `deltacipta` | `5GqCj17r4RKdU9DKdx1W67DuaP9TtXtUfUa1VYArWXffZDYP` | - | 2026-12-18 16:13:41 | 6m8s | `0x70202ba0132a06cc...` |
+| 51 | `deltakarya` | `5CSXteVDZ3MwvyQCiAUeJZomDxo3iyH7AcZY8HWB6JYwccuu` | - | 2026-12-18 16:51:06 | 1m8s | `0x5cf663a5d4ebcaf3...` |
+| 52 | `deltaperdana` | `5F68icrhgWY5ZcqbjVi4dtYUwsxuJ7mAnLNCz6Ggq9aFuhTD` | - | 2026-12-18 16:52:39 | 8m39s | `0xdb194b075f63a807...` |
+| 53 | `deltasakti` | `5HP1nCmuDyyyihaeQuNABVio7Axy1RXZRMdeu5sp7CYsdsaQ` | - | 2026-12-18 16:13:40 | 11m13s | `0x70202ba0132a06cc...` |
+| 54 | `deltautama` | `5HBRC1sLTF9Np9YVpGfynjhUFsH6G8vwNsz8RnR99jLdNjSy` | - | 2026-12-18 16:42:37 | 6m46s | `0x9b5f76b2ef7f0fa1...` |
+| 55 | `dewantaraksatria` | `?` | - | 2026-12-17 19:32:35 | 11m38s | `0x9012284c4c40759b...` |
+| 56 | `directorutama` | `?` | - | 2026-12-17 20:51:18 | 36m19s | `0x2f6f11f37721f28b...` |
+| 57 | `direktorneumann` | `?` | - | 2026-12-17 20:19:00 | 1m5s | `0x3bc4b10d7124c529...` |
+| 58 | `dortmundjakob` | `?` | - | 2026-12-17 19:24:23 | 31m40s | `0xc38fa7ae0da19986...` |
+| 59 | `eaglebestari` | `?` | - | 2026-12-17 18:41:57 | 3m18s | `0xcdb3cdaef012fdc4...` |
+| 60 | `eaglechapman` | `?` | - | 2026-12-17 19:29:32 | 5m51s | `0x1218d76315f60406...` |
+| 61 | `eaglegoh` | `?` | - | 2026-12-17 19:55:46 | 34m47s | `0x0bf5b90944870af8...` |
+| 62 | `easton63hawaii` | `?` | - | 2026-12-17 20:27:59 | 1m25s | `0xa2f9788fc511197c...` |
+| 63 | `elangperkasamahkota` | `?` | - | 2026-12-17 19:05:13 | 26m51s | `0x9237aaafe2628637...` |
+| 64 | `eliteabadi` | `?` | - | 2026-12-17 19:37:53 | 1m11s | `0x26a34fc3d42cf26b...` |
+| 65 | `elitebestari` | `?` | - | 2026-12-17 20:32:51 | 56m41s | `0x355c492b54831465...` |
+| 66 | `emily47dallas` | `?` | - | 2026-12-17 20:18:13 | 5m5s | `0xbb1721c4c2dbc29c...` |
+| 67 | `emma19bayern` | `?` | - | 2026-12-17 19:30:57 | 11m47s | `0xab2f309832f307eb...` |
+| 68 | `entdeckerbrand` | `?` | - | 2026-12-17 21:17:35 | 23m51s | `0x5ad361c25f15519b...` |
+| 69 | `erdbeereniklas` | `?` | - | 2026-12-17 20:07:31 | 17m44s | `0xf8648e0d884d8577...` |
+| 70 | `evelynalaska` | `?` | - | 2026-12-17 19:07:36 | 1m40s | `0xfaae855ee48fa170...` |
+| 71 | `falconcahaya` | `?` | - | 2026-12-17 19:35:46 | 3m10s | `0x0ef99acf6680833b...` |
+| 72 | `falconchapman` | `?` | - | 2026-12-17 21:10:37 | 14m48s | `0xb647cdab10dc48c9...` |
+| 73 | `falconmakmur` | `?` | - | 2026-12-17 20:27:07 | 6m33s | `0x2e0d41cf4cc769ce...` |
+| 74 | `falconmercer` | `?` | - | 2026-12-17 20:53:26 | 4m53s | `0xa794be7ef305a74e...` |
+| 75 | `falconporter` | `?` | - | 2026-12-17 19:54:43 | 16m39s | `0xc4defc1ebf29be41...` |
+| 76 | `falconthornton` | `?` | - | 2026-12-17 19:13:18 | 4m38s | `0xa98913d18bfec954...` |
+| 77 | `falkefischer` | `?` | - | 2026-12-17 19:59:44 | 10m35s | `0x4eb6dceec6760955...` |
+| 78 | `feuermueller` | `?` | - | 2026-12-17 19:37:16 | 12m19s | `0xd2b9a1b3166f8107...` |
+| 79 | `feuerschmidt` | `?` | - | 2026-12-17 19:38:16 | 30m44s | `0x1414713b4ef3788e...` |
+| 80 | `finnaudi` | `?` | - | 2026-12-17 19:02:54 | 1m37s | `0xb87fcb3274a26572...` |
+| 81 | `forschermeier` | `?` | - | 2026-12-17 20:15:18 | 20m23s | `0x5647ebf7ed38e085...` |
+| 82 | `founderong` | `?` | - | 2026-12-17 19:25:54 | 17m36s | `0x95f604dea58c3d8a...` |
+| 83 | `franziskawolf47` | `?` | - | 2026-12-17 18:57:09 | 1m47s | `0x0e32cda9823ea936...` |
+| 84 | `freiburgjan` | `?` | - | 2026-12-17 19:02:04 | 1m47s | `0xccd78b26167a2ff9...` |
+| 85 | `gabriel64apple` | `?` | - | 2026-12-17 18:51:07 | 4m1s | `0xd65406035ab79db6...` |
+| 86 | `gatotkacasinggasana` | `?` | - | 2026-12-17 19:01:06 | 5m57s | `0xf22d40b240a15183...` |
+| 87 | `generalsutton` | `?` | - | 2026-12-17 20:16:01 | 34m35s | `0x4b047ac61b9fb2d8...` |
+| 88 | `habichtbaron` | `?` | - | 2026-12-17 20:36:01 | 7m50s | `0x5a0fba6a749bd719...` |
+| 89 | `habichtritter` | `?` | - | 2026-12-17 19:32:22 | 5m46s | `0x3288e4bb6b3528fb...` |
+| 90 | `haris99avanza` | `?` | - | 2026-12-17 18:44:14 | 5m41s | `0xa666b210eb957c96...` |
+| 91 | `hueterzimmermann` | `?` | - | 2026-12-17 18:54:54 | 12m33s | `0xabe769a33a1ef98d...` |
+| 92 | `huntermanhattan97` | `?` | - | 2026-12-17 18:30:31 | 5m12s | `0xc5374771c9ce8516...` |
+| 93 | `indra11durian` | `?` | - | 2026-12-17 20:14:47 | 37m19s | `0x34a890cf84e0790b...` |
+| 94 | `isaaccampbell` | `?` | - | 2026-12-17 19:39:02 | 5m16s | `0xa410a0b1920191c3...` |
+| 95 | `jacksoncampbell20` | `?` | - | 2026-12-17 19:00:05 | 3m53s | `0xb6ca45efc695b49f...` |
+| 96 | `jakobbayern26` | `?` | - | 2026-12-17 19:23:29 | 5m5s | `0x17a14eb8aed68c1b...` |
+| 97 | `jonaskonig92` | `?` | - | 2026-12-17 19:02:17 | 22m18s | `0xccd78b26167a2ff9...` |
+| 98 | `juliankranji23` | `?` | - | 2026-12-17 20:07:05 | 11m8s | `0x6dd6872bb71ead8d...` |
+| 99 | `junhaoyow` | `?` | - | 2026-12-17 20:14:02 | 36m51s | `0xff1575ca247b3ce5...` |
+| 100 | `justiceprescott` | `?` | - | 2026-12-17 18:41:10 | 2m21s | `0x5c353be10bc5ac76...` |
+| 101 | `justicethornton` | `?` | - | 2026-12-17 18:52:40 | 13m24s | `0x175670d4ca9c8bc8...` |
+| 102 | `kainovena` | `?` | - | 2026-12-17 19:33:34 | 1m55s | `0x16df11cf7be03a3e...` |
+| 103 | `kaisersbauer` | `?` | - | 2026-12-17 19:26:58 | 2m23s | `0xee27593044cd6192...` |
+| 104 | `kaiserskoenig` | `?` | - | 2026-12-17 19:22:16 | 35m15s | `0xafe1575298b646cd...` |
+| 105 | `katharinaweber56` | `?` | - | 2026-12-17 20:08:13 | 26m38s | `0x5b0e529dc18bd996...` |
+| 106 | `keppelmerdeka` | `?` | - | 2026-12-17 20:12:20 | 35m52s | `0x77dfc1284d83d58a...` |
+| 107 | `keppelng` | `?` | - | 2026-12-17 18:49:02 | 8m56s | `0x2606db7b1f9ef166...` |
+| 108 | `kijangkencanadigdaya` | `?` | - | 2026-12-17 20:18:02 | 6m50s | `0x31054476c7c9af7a...` |
+| 109 | `kijangkencanapembina` | `?` | - | 2026-12-17 19:36:28 | 34m9s | `0x0c8f7d9ff13e2c14...` |
+| 110 | `konignele` | `?` | - | 2026-12-17 21:36:08 | 23m39s | `0x6ef40bd1b756ad1a...` |
+| 111 | `kresnaabadi` | `?` | - | 2026-12-17 20:20:10 | 3m57s | `0x62ccbaae64504570...` |
+| 112 | `kuehnweber` | `?` | - | 2026-12-17 21:04:30 | 7m15s | `0x535283b2c6f57640...` |
+| 113 | `kuppeschroeder` | `?` | - | 2026-12-17 18:47:16 | 2m28s | `0x5032dfbf04b32dce...` |
+| 114 | `lioncitysejahtera` | `?` | - | 2026-12-17 20:19:33 | 1m1s | `0x88d0650c69098466...` |
+| 115 | `lucasalaska` | `?` | - | 2026-12-17 20:31:34 | 41m10s | `0x4bd6ec7f28350c65...` |
+| 116 | `maramisluhur` | `?` | - | 2026-12-17 18:54:26 | 6m57s | `0x474fe3c6e8d2649c...` |
+| 117 | `maramispedang` | `?` | - | 2026-12-17 19:23:16 | 25m55s | `0xc6b6050516ba890b...` |
+| 118 | `marcus38merlion` | `?` | - | 2026-12-17 18:44:35 | 1m0s | `0x7177542fc3dbe12c...` |
+| 119 | `mariaopel` | `?` | - | 2026-12-17 20:48:19 | 60m48s | `0xc97a932f3b048f6b...` |
+| 120 | `marshalporter` | `?` | - | 2026-12-17 21:43:05 | 6m25s | `0xf03ebeb13ac8c442...` |
+| 121 | `merlionwawasan` | `?` | - | 2026-12-17 19:39:20 | 12m11s | `0x8f5a24b37e55ee52...` |
+| 122 | `mingdurianbf` | `?` | - | 2026-12-17 19:31:34 | 41m21s | `0x871a9089a98f121f...` |
+| 123 | `ministergoh` | `?` | - | 2026-12-17 18:54:20 | 7m39s | `0x0fc5c26e81b19709...` |
+| 124 | `mochtarlubisperkasa` | `?` | - | 2026-12-17 19:42:01 | 14m40s | `0xe36cabb07a543ad7...` |
+| 125 | `mochtarlubisperwira` | `?` | - | 2026-12-17 19:39:30 | 7m45s | `0xbada0ec6e784c3e8...` |
+| 126 | `nexuskhoo` | `?` | - | 2026-12-17 18:46:48 | 3m34s | `0x728788f27c3a4152...` |
+| 127 | `nexusyeoh` | `?` | - | 2026-12-17 20:08:27 | 8m31s | `0xb6be6be965d0112a...` |
+| 128 | `novenaalyssa` | `?` | - | 2026-12-17 19:16:32 | 37m26s | `0xf48a56705af4ad42...` |
+| 129 | `oliviacampbell` | `?` | - | 2026-12-17 20:09:46 | 1m23s | `0x226236068f6c95ba...` |
+| 130 | `orionwawasan` | `?` | - | 2026-12-17 20:16:23 | 2m10s | `0xe5dc9e1f0364d239...` |
+| 131 | `patriotcrawford` | `?` | - | 2026-12-17 19:13:58 | 9m22s | `0x57a049be6dd18615...` |
+| 132 | `patriotrhodes` | `?` | - | 2026-12-17 19:48:57 | 21m24s | `0x9683d7bc66f31bb7...` |
+| 133 | `paul40munchen` | `?` | - | 2026-12-17 19:41:58 | 18m12s | `0xe36cabb07a543ad7...` |
+| 134 | `pfeilbrand` | `?` | - | 2026-12-17 21:42:42 | 5m12s | `0x1b713f2406a39da6...` |
+| 135 | `phoenixcemerlang` | `?` | - | 2026-12-17 19:05:41 | 11m3s | `0x1263c94448a4c3a8...` |
+| 136 | `pinnaclepierce` | `?` | - | 2026-12-17 18:46:54 | 2m26s | `0xa33014497be2a720...` |
+| 137 | `pioneerharding` | `?` | - | 2026-12-17 20:11:00 | 10m4s | `0x4482f1164ef72ff4...` |
+| 138 | `pioneersentosa` | `?` | - | 2026-12-17 19:20:46 | 42m24s | `0xd85b2bda03440d46...` |
+| 139 | `pioneersinclair` | `?` | - | 2026-12-17 19:39:15 | 2m15s | `0xe1c28bd3c4bf3e13...` |
+| 140 | `pioneerteo` | `?` | - | 2026-12-17 19:42:55 | 3m13s | `0x92e4a6f9e890b4de...` |
+| 141 | `polarisbestari` | `?` | - | 2026-12-17 20:12:58 | 36m55s | `0xf0de47abf7cf3ec7...` |
+| 142 | `rachel34kranji` | `?` | - | 2026-12-17 20:40:29 | 3m28s | `0xb2b06cb10570cea2...` |
+| 143 | `rangerbradford` | `?` | - | 2026-12-17 19:47:17 | 5m5s | `0xfb625d52ff77f014...` |
+| 144 | `rendrapersada` | `?` | - | 2026-12-17 21:20:24 | 36m18s | `0xfb4be59e1770af85...` |
+| 145 | `rimbacahaya` | `5FSwXJWTenrwjcSuytW4vZs7XPqcs7KqNTjLi7GTwQtQeBLG` | - | 2026-12-18 16:08:41 | 1m57s | `0x90eab5c3a8ae5f8f...` |
+| 146 | `rimbamerdeka` | `5Hjk1Pus27nhjjWin1R1Z4idM951rziLYHGfccLEZopCB41x` | - | 2026-12-18 16:37:52 | 2m24s | `0x803a1adfba0e7ee6...` |
+| 147 | `ritterneumann` | `?` | - | 2026-12-17 19:38:58 | 44m26s | `0xa410a0b1920191c3...` |
+| 148 | `savanagemilang` | `5E3HRhqFs5nofSA2RC4J9J5JQEvoao9trpph121ZbDft1dDB` | - | 2026-12-18 16:53:14 | 9m19s | `0x13b3e07a2d4da8cf...` |
+| 149 | `savanakokoh` | `5Eyzkp9E3bCEUtJve9SN7iP737E6cyYUmmJW264opZcNi5EE` | - | 2026-12-18 16:10:49 | 1m27s | `0x95c321151e47ce9a...` |
+| 150 | `savanaperwira` | `5DdR6oYbXJbxam5QjPAUFiZTMtZwXtftPmwH1vU9gTk4F1Ut` | - | 2026-12-18 16:28:52 | 5m48s | `0x6e401c51e07653c8...` |
+| 151 | `savanaprima` | `5FKq4Cc2j4sDRu6vW8KcDyAj3SsPMAEe2nxit4uU5x3Qeu8t` | - | 2026-12-18 16:14:36 | 0m49s | `0x7be9d2ea9451cb67...` |
+| 152 | `scheitelkaiser` | `?` | - | 2026-12-17 20:18:19 | 36m8s | `0xbb1721c4c2dbc29c...` |
+| 153 | `seankmarina79` | `?` | - | 2026-12-17 19:50:11 | 11m43s | `0x883fe71ea8c28739...` |
+| 154 | `sebastianhirsch72` | `?` | - | 2026-12-17 20:26:22 | 6m1s | `0xdb9c42038a7277c4...` |
+| 155 | `sentinelprescott` | `?` | - | 2026-12-17 19:13:37 | 15m48s | `0x95d8114091b05b24...` |
+| 156 | `septiankurniawan` | `?` | - | 2026-12-17 19:41:23 | 33m35s | `0x3d8b6e17c367418a...` |
+| 157 | `sigmamakmur` | `?` | - | 2026-12-17 20:15:19 | 43m28s | `0x5af310c806b02d32...` |
+| 158 | `silveradomason` | `?` | - | 2026-12-17 19:36:57 | 4m10s | `0xd9467e02f6c1340c...` |
+| 159 | `singacheng` | `?` | - | 2026-12-17 19:31:27 | 49m36s | `0x1cfb865666e87b6f...` |
+| 160 | `singajaya` | `?` | - | 2026-12-17 18:58:28 | 3m7s | `0x23d4ea6cb6ce8757...` |
+| 161 | `soekarnoberdaulat` | `?` | - | 2026-12-17 20:16:22 | 3m50s | `0xe5dc9e1f0364d239...` |
+| 162 | `soekarnomerdeka` | `?` | - | 2026-12-17 20:59:11 | 13m59s | `0x3eb8176d15e45c5f...` |
+| 163 | `souveraenwagner` | `?` | - | 2026-12-17 20:22:49 | 5m6s | `0x0045282d430987b5...` |
+| 164 | `sovereignlee` | `?` | - | 2026-12-17 20:42:31 | 62m59s | `0x6712265624bbe2f9...` |
+| 165 | `spitzebrand` | `?` | - | 2026-12-17 19:09:14 | 3m50s | `0x956f3fa8ece7f16c...` |
+| 166 | `starkschroeder` | `?` | - | 2026-12-17 19:00:06 | 7m13s | `0xb6ca45efc695b49f...` |
+| 167 | `striderprescott` | `?` | - | 2026-12-17 18:55:09 | 11m48s | `0x3e8510b0f5d2016c...` |
+| 168 | `sturmfischer` | `?` | - | 2026-12-17 20:41:37 | 21m52s | `0xeef0eeb9b37249f3...` |
+| 169 | `sturmherzog` | `?` | - | 2026-12-17 21:36:27 | 25m26s | `0x6bd3b98a752fefcd...` |
+| 170 | `sudirmanperisai` | `?` | - | 2026-12-17 20:42:03 | 15m16s | `0xaaccaed749c64639...` |
+| 171 | `summitong` | `?` | - | 2026-12-17 21:37:14 | 11m2s | `0x57d017bdd8beb34a...` |
+| 172 | `sutomoagung` | `?` | - | 2026-12-17 21:12:02 | 88m52s | `0xe87238c6bf322a3c...` |
+| 173 | `sutomogemilang` | `?` | - | 2026-12-17 20:20:22 | 4m51s | `0xa1e0a4f0e6213504...` |
+| 174 | `tapferschwarz` | `?` | - | 2026-12-17 18:50:01 | 9m51s | `0x1f74bf1c82f97f12...` |
+| 175 | `terataijaya` | `5CVNo5cC1gCko7BiCmqgK7MrMbtCxruRE9QvZG1xu99ZVNVE` | - | 2026-12-18 16:12:42 | 0m55s | `0x6f7e73479c051ffc...` |
+| 176 | `terataiperwira` | `5DvoxYAwmv8i4qXiuTcpBbETZDSp3g5mzBm14xRRiCK2vG1H` | - | 2026-12-18 16:12:38 | 1m46s | `0x1c934a92c7997f55...` |
+| 177 | `tim18apfel` | `5DAWERMiVR1iD3WHAuKFCJ8b5svCAn4LHCeP33tdK1AjoTx2` | - | 2026-12-18 16:29:27 | 6m1s | `0x1f51d0f7a32f9936...` |
+| 178 | `timhimbeereee` | `5F9epsxoYpq4JAARr4J5Yqyr8UoDRp7uuZ8poWSbEX6qR8PW` | - | 2026-12-18 17:00:04 | 16m22s | `0x242e3f77977aa518...` |
+| 179 | `titanhayward` | `5GviauSBZiCkw6RbR1fuHb9QkMaQuYrVZWLnVuo7ULA2wNRD` | - | 2026-12-18 16:54:29 | 7m32s | `0xdb0c5e3a3798e4b5...` |
+| 180 | `titanlee` | `5DidZJfUVTcZ1XvJQayxNVPT1ZVqZLZLUw8Hkc1KGWqwgJNx` | - | 2026-12-18 16:51:11 | 7m16s | `0x1445b5d813c835ad...` |
+| 181 | `titanmorrison` | `5GUHyiWCazWRP8TRTHNFDHbx8i6AXjmb4TRKk1kgGQtLk4Uo` | - | 2026-12-18 16:49:53 | 2m28s | `0xffd3a717563802c5...` |
+| 182 | `titanng` | `5HRTkAWM3wfbuVtksJdLVmxXb2hJF8QDFmN3RevJHK4azkf2` | - | 2026-12-17 21:37:21 | 55m7s | `0xb7bc68b82c8c82e8...` |
+| 183 | `titansterling` | `5Du19K68YCr3DCdrGzbAi1ukJXLjDXXaVSKSzto7FuvGJyqg` | - | 2026-12-18 16:57:21 | 13m44s | `0x5e71c242eab5ebd0...` |
+| 184 | `tri15persib` | `5ESZuhXpAX6czxakqRmx6eLfEJNbfgToNnLxSaj7zbHmoPUr` | - | 2026-12-18 16:09:35 | 5m2s | `0x68772bff61f14171...` |
+| 185 | `tulipberjaya` | `5DoKtoomPvu4aUZc9AL68Ef2YnY66jQxo2RDddjzoRwwsV7D` | - | 2026-12-18 16:30:17 | 2m13s | `0x7b89e6dc5c076979...` |
+| 186 | `tulipindah` | `5GWoKcA8b6o52okTLPpQvrB6PMewcp5dksRErRu2XmusDvN3` | - | 2026-12-18 16:07:26 | 0m50s | `0x67d5a893651b448b...` |
+| 187 | `tulipmustika` | `5G9SWKwYWAVKN7Seuo2hh7ir4rK65hbkPd5AD6oFk3AzaQLo` | - | 2026-12-18 16:08:00 | 1m19s | `0x2e74572375d6c057...` |
+| 188 | `tulipratna` | `5CyFgNDmMkcnoGt4Na5gbPCQbk2fjuPnyHdAygTTryN5xzYG` | - | 2026-12-18 16:48:21 | 4m21s | `0x574ae14dce921bf8...` |
+| 189 | `tuliputama` | `5G3tbvfrpCzcU52xcZ6Fi8DoQh2cV91x9B3wcDzpeskQEc5C` | - | 2026-12-18 16:47:17 | 3m45s | `0xcf77138f18125074...` |
+| 190 | `tumenggungdelima` | `5GEJQqrRtZP4Qknr4XqeQGjbUqUHGb6yc7vfqPg6EkUE2ePN` | - | 2026-12-18 16:14:13 | 5m26s | `0xb9f9a9c10de62523...` |
+| 191 | `tumenggungtangguh` | `5CG6rLWpFAcmipk8UCL5Ft7gSfDbyxeNcWZCsXj8ZbCjdn4L` | - | 2026-12-18 16:51:06 | 1m17s | `0x5cf663a5d4ebcaf3...` |
+| 192 | `tundramakmur` | `5ERa7PeyzJj2hLEi4oKjZgy9jBR6gsFN3PuqCLhTC6cQS8xJ` | - | 2026-12-18 16:49:14 | 5m21s | `0x012e8e8b490b0ddf...` |
+| 193 | `tundramandiri` | `5GxFcUyQj6kxmsWSAYiHbPTGq3cZfysRU3zTefQgYwPYwKLm` | - | 2026-12-18 16:07:56 | 4m14s | `0x62737e26ae46cc9f...` |
+| 194 | `tundrasurya` | `5Fy1CWWmzEEpsvGiypZyoYRzJKHVFPLmCEw9MaZYwrvPkioQ` | - | 2026-12-18 16:55:21 | 4m0s | `0x1ec1a40b8a2a1eef...` |
+| 195 | `tylerwarriors` | `5EPFRMj7d9NXr3P7zksCZVr4XukcgKmgmTXCu6HyoGg8A9fA` | - | 2026-12-18 16:35:45 | 2m9s | `0x993483ff54e08289...` |
+| 196 | `valorwarren` | `5CskQMqJ7snjpP7pAd48K8ZSgMDuiDJd8cyat2U5NdscGvef` | - | 2026-12-17 18:43:02 | 0m53s | `0x9565a0adcba8fc19...` |
+| 197 | `vanguardbishop` | `5HmoPf9arL5ydRtgY165hBaTBC3fNEs3LrFDKvs12QfCn1ar` | - | 2026-12-17 20:48:49 | 8m7s | `0xc75d690bf77414f4...` |
+| 198 | `vanguardfoster` | `5CyK2UXtJdZ4tTtQJnX3iEViaXj84AsZsW8XgmK6hRMeMzyi` | - | 2026-12-18 16:35:45 | 0m51s | `0x993483ff54e08289...` |
+| 199 | `vanguardhollis` | `5HHm7pphtm7dqzaoTMow1kybmhr8PWhjr6utBVehiaNmSizJ` | - | 2026-12-17 18:46:28 | 7m34s | `0x24b0384ac6a0f86e...` |
+| 200 | `vanguardjaya` | `5CLR5qjR9ixeWCHbacMRmZ6N9eh29eCLa5HjrZfPWtZ1PMZg` | - | 2026-12-18 16:16:01 | 2m32s | `0xdc308263eda1b09e...` |
+| 201 | `vanguardpierce` | `5F28SWAKgqUtdCnSCsCYCom6H3aBpcBvDCcTgEsLQA7iVhZr` | - | 2026-12-18 16:58:07 | 4m8s | `0xefd17819db81fd2e...` |
+| 202 | `verteidigerbecker` | `5Ee1pQxtRgwbKydj7M4XPFiTiDc41CAzLjhLkDesXSqHwV55` | - | 2026-12-18 16:07:26 | 3m40s | `0x67d5a893651b448b...` |
+| 203 | `verteidigerschmidt` | `5D1AjnVxyYx1cwnemR6TVT1AHYq66rMfjKJUgyR3NgCjGK2u` | - | 2026-12-18 16:14:10 | 6m38s | `0xb9f9a9c10de62523...` |
+| 204 | `victorialakers` | `5C6xrr4t5JU6D5K1R9sYi6M5txXgsrNDzkKrpC8o4GmreHXA` | - | 2026-12-17 20:41:34 | 31m36s | `0xeef0eeb9b37249f3...` |
+| 205 | `victoriapatriots13` | `5GRMEcnAwhVga8PZt1KyFTYL3yRVryasdQPgbCavPwf9mexv` | - | 2026-12-17 19:23:00 | 0m32s | `0xa5932e3fa4777f5b...` |
+| 206 | `vincent12berlin` | `5EfESQMTXmzMjdNrARe5XSco15rBdjAm3FnLUy9aTJgKgro9` | - | 2026-12-18 16:34:33 | 11m15s | `0x81fed315ff9d7170...` |
+| 207 | `viperlayla` | `5DEbveLGtUXhfmctA2JaR4RVVCWiDXExLT8FCC9ixhxLuXSN` | - | 2026-12-18 16:54:52 | 10m58s | `0x2c31bdf5b7fbfb50...` |
+| 208 | `voyagerbishop` | `5EZ81UDQzUcXC1Qw8qRMxMGSCp3bXeTsYxMGbV96WfgyAeyL` | - | 2026-12-18 16:11:57 | 2m17s | `0xf24f3860a0054d6f...` |
+| 209 | `voyagerchapman` | `5DYnBnmWwoZWNTNCtx5NPFHRgd27nd2GPEFUCyt1u5vuNe6A` | - | 2026-12-18 16:10:37 | 0m49s | `0x648fae13279612bf...` |
+| 210 | `voyagerfletcher` | `5Dfbxd8GoZCS8vPFSqidVdxHhqt9h7UhT3tS8DXhs93DGXsx` | - | 2026-12-18 16:34:42 | 11m43s | `0x5bf445d9da565c39...` |
+| 211 | `waechterlang` | `5FNyxDeV52qivJumUeY2iztya1ENh3ngzGe7a6AHPTqU5gTS` | - | 2026-12-17 19:18:12 | 2m56s | `0x45634342c7f40480...` |
+| 212 | `wahidgemilang` | `5DNGbYirVQzCh73WvD3tX2EEEcxgUpX5CJ2tATnWfomWdh27` | - | 2026-12-18 16:12:08 | 9m41s | `0x7f743391088992f6...` |
+| 213 | `wahidperkasa` | `5GLLrPpWTY8X7C4dRGY12DvgDUtatYwnZeTNDR9Lpyge618r` | - | 2026-12-18 16:56:02 | 7m31s | `0xc11608f6484841f3...` |
+| 214 | `wahidperwira` | `5CrF71ThirudVZZqa5eXA8BdKzcm5X82D1zXR59iJp8ZjebS` | - | 2026-12-18 16:10:14 | 2m59s | `0xe36c6878e4efb1bb...` |
+| 215 | `wahidutama` | `5DE7tkYmUQgXvMuESkiZG3GyBP4R7KQZimWJ4zuQWvg4EZ4k` | - | 2026-12-18 16:49:33 | 5m50s | `0x950d411e70c0782e...` |
+| 216 | `waletbudiman` | `5DqAZbq1F8EfxsraoRDnYceUzD1c36AJ246UdCiGvYmCgr6C` | - | 2026-12-18 16:42:49 | 13m20s | `0x69b08b62dc961f3b...` |
+| 217 | `waletcahaya` | `5Ekfo829nLNQLMxyFRKnp1P1zk8fLBp821xUdiumVoAbkcMS` | - | 2026-12-18 16:05:12 | 2m42s | `0x75488a4f2c0385f8...` |
+| 218 | `waletjaya` | `5CSVzHbczjMqfnSNpunCsKutwApQxdCq1BAHFxiS6mzmAz63` | - | 2026-12-18 16:53:35 | 10m2s | `0x7d375fb30802d0e7...` |
+| 219 | `waletkesuma` | `5GeZqZ3gL7ThBiFgGQogRXJ2RRUusAyucTyTb8vMFtuK7kw2` | - | 2026-12-18 16:35:22 | 0m46s | `0x49d3e85c9ff83bac...` |
+| 220 | `waletmakmur` | `5DHXyXEyzMJAMKhuV6A1Zmabwz5DRS2MNDbn7B3rJA8jrp4r` | - | 2026-12-18 16:57:22 | 6m6s | `0xa59c0167812f7ca2...` |
+| 221 | `wardenmorrison` | `5Fqk7x1ebdVVaXNTm3gziox9zAbbvuY1kHGG3DqsesLj4eVu` | - | 2026-12-17 19:46:17 | 10m19s | `0x01d75fa887d7b1ec...` |
+| 222 | `wardensinclair` | `5FSSuL5kd7jRR7qferVtcYvPaoJK7Vz1jzixQtdeZUiWxVTf` | - | 2026-12-18 16:15:28 | 6m19s | `0xcbfeca8ea222e8b8...` |
+| 223 | `warriorsnora` | `5GZXUSM9HJi4apC4i9CbmAXvNePYbcdYt84vp24D8RZBAqeP` | - | 2026-12-18 16:29:48 | 6m51s | `0x44b305601cf4f135...` |
+| 224 | `wawan24innova` | `5CVEXqFunUnNcv3nhuCncfTQGuBM8csCyseG6cgX3jgbsYQb` | - | 2026-12-17 18:41:40 | 2m29s | `0x7ac028c715006eec...` |
+| 225 | `wijayabayu` | `5GVQVNmpNCfWKimsaAonWCswQbg6U6JGunuUA17nTHESiJu1` | - | 2026-12-18 16:36:35 | 7m3s | `0x603b17cf2db67bf5...` |
+| 226 | `wisanggeniberdaulat` | `5FSg5fn9Z2g9tfVZRGvC5cCw449QEBaJFuo2DRXXZveYJYK7` | - | 2026-12-18 16:35:50 | 12m46s | `0xf6b965076e3800e5...` |
+| 227 | `wisanggeniberjaya` | `5FR4wmpX4evsueetasRA5tbyMfrabZcTiope8Q43Xc7iudNn` | - | 2026-12-18 16:27:28 | 4m20s | `0xa55c892315cbef3a...` |
+| 228 | `wisanggenicahaya` | `5E29WbwiGfs3r5U8LumjfY1FycwBVA9yruuLeCyGeWRQR75f` | - | 2026-12-18 16:35:59 | 12m40s | `0xedfd6649af899dfa...` |
+| 229 | `wisanggenigemilang` | `5EngeYjnY9qXUxiPBKXYbQk9z3MP5WyLSVUVkpqtQZmKsjjJ` | - | 2026-12-18 16:59:59 | 8m43s | `0xb646c5e93521e618...` |
+| 230 | `wisanggenipengawal` | `5GhRditsXN31Nn77qbwkqdLUWU5iWYBDaW81q9BHRnQj3Lc5` | - | 2026-12-18 16:04:24 | 1m56s | `0x249335986e13dd97...` |
+| 231 | `wisanggenisakti` | `5H94rKFq4KDpY9qVjtvcdxX7Ha4d7p4vV932upb65tQMKrDH` | - | 2026-12-18 16:27:29 | 4m33s | `0xa55c892315cbef3a...` |
+| 232 | `wisanggenisatria` | `5ENntnuM9Mrerb1WdQBbnDCsUG6Ntv4N6AzNSMsUrMd7b22F` | - | 2026-12-18 16:34:47 | 4m51s | `0x5bf445d9da565c39...` |
+| 233 | `xeniarizky` | `5DCTQZ7SMsonCpj6aEBpz2h7VwFXmZ1oyuiMNcBGtqbr6XoT` | - | 2026-12-17 19:41:15 | 2m0s | `0x7cfd59355a873e57...` |
+| 234 | `yoga82baliunited` | `5EGTAVTrQdZ5QniG4CiKw8PF2a9DLZxUAwHe1oEcwiLBxVD2` | - | 2026-12-18 16:29:24 | 5m47s | `0xdfb745cea73ab7f3...` |
+| 235 | `yudistiraagung` | `5CoSzhRUaqU8964c81ddsNProDjGhkiBhJmAafEF1AHYJEmt` | - | 2026-12-18 16:29:35 | 6m26s | `0x1f51d0f7a32f9936...` |
+| 236 | `yudistiraintan` | `5C7bg46mRhk1uzKwVvgVBD5dBwtfQJQviaWsqRNeSvA3AGSf` | - | 2026-12-18 16:48:47 | 5m3s | `0x9243015a23921028...` |
+| 237 | `yuorchard45` | `5DkDVLAPgPXZ7LUaPNWDUR1vNhsqC3nQFPTjcmVrEPKf12UF` | - | 2026-12-18 16:21:47 | 12m23s | `0x65157af7741eed77...` |
+| 238 | `yutoh32` | `5CAfnuzHqpzveKxfhBVjkjGWYMg2AtEywXsy8apsHgM81s31` | - | 2026-12-17 19:26:25 | 12m36s | `0x1f98efa6611086da...` |
+| 239 | `zenithfletcher` | `5ETTbUNKbGfBszpYs8Uq43UHgTdUpGiKvhuGkzpdpxtWShBj` | - | 2026-12-18 16:08:41 | 5m10s | `0x90eab5c3a8ae5f8f...` |
+| 240 | `zenithharmoni` | `5FZm6Jwsv8eijz2fVnkwyBjXVQqWXwyMo6UPd93Y96N1hxaL` | - | 2026-12-17 19:27:06 | 13m37s | `0x0f1b297b2efd52d5...` |
+| 241 | `zenithlee` | `5HjH7Fh1hPZ5Kkrn7D4huovgE51MPGXjU8e42T8BSzm3d5ij` | - | 2026-12-18 16:49:43 | 5m37s | `0x950d411e70c0782e...` |
+| 242 | `zenithmegah` | `5HEXdFHgczG74TPhcU1qmRGxsnt1CnG1K7GnkTmRq3xZyfbe` | - | 2026-12-17 18:55:07 | 11m38s | `0xfed7bfa95ddea081...` |
+| 243 | `zihao26tan` | `5CmL2Sj2Xj4PvGcvXYHxX4AAKpDBFJviWttpMw12eZw8YYRb` | - | 2026-12-18 16:05:21 | 2m53s | `0x8fd68b07edd0cbc1...` |
 
-## Riwayat Claim
+---
+*Auto-generated*
 
-| Waktu | Nama | IP | FLOP | Durasi |
-|:---|:---|:---|:---:|:---:|
-| 2026-12-18 16:37:52 | `rimbamerdeka` | 31.223.*.* | 5 | 144s |
-| 2026-12-18 16:36:35 | `wijayabayu` | 72.56.*.* | 5 | 423s |
-| 2026-12-18 16:35:59 | `wisanggenicahaya` | 180.149.*.* | 5 | 760s |
-| 2026-12-18 16:35:50 | `wisanggeniberdaulat` | 88.235.*.* | 5 | 766s |
-| 2026-12-18 16:35:45 | `vanguardfoster` | 103.249.*.* | 5 | 51s |
-| 2026-12-18 16:35:45 | `tylerwarriors` | 142.173.*.* | 5 | 129s |
-| 2026-12-18 16:35:22 | `waletkesuma` | 181.162.*.* | 5 | 46s |
-| 2026-12-18 16:34:47 | `wisanggenisatria` | 124.217.*.* | 5 | 291s |
-| 2026-12-18 16:34:42 | `voyagerfletcher` | 212.241.*.* | 5 | 703s |
-| 2026-12-18 16:34:33 | `vincent12berlin` | 148.69.*.* | 5 | 675s |
-| 2026-12-18 16:30:17 | `tulipberjaya` | 102.47.*.* | 5 | 133s |
-| 2026-12-18 16:29:48 | `warriorsnora` | 176.41.*.* | 5 | 411s |
-| 2026-12-18 16:29:35 | `yudistiraagung` | 122.167.*.* | 5 | 386s |
-| 2026-12-18 16:29:27 | `tim18apfel` | 185.226.*.* | 5 | 361s |
-| 2026-12-18 16:29:24 | `yoga82baliunited` | 150.253.*.* | 5 | 347s |
-| 2026-12-18 16:28:52 | `savanaperwira` | 5.151.*.* | 5 | 348s |
-| 2026-12-18 16:27:29 | `wisanggenisakti` | 102.80.*.* | 5 | 273s |
-| 2026-12-18 16:27:28 | `wisanggeniberjaya` | 92.42.*.* | 5 | 260s |
-| 2026-12-18 16:21:47 | `yuorchard45` | 222.252.*.* | 5 | 743s |
-| 2026-12-18 16:16:01 | `vanguardjaya` | 78.173.*.* | 5 | 152s |
-| 2026-12-18 16:15:28 | `wardensinclair` | 102.213.*.* | 5 | 379s |
-| 2026-12-18 16:14:36 | `savanaprima` | 14.191.*.* | 5 | 49s |
-| 2026-12-18 16:14:13 | `tumenggungdelima` | 103.182.*.* | 5 | 326s |
-| 2026-12-18 16:14:10 | `verteidigerschmidt` | 202.44.*.* | 5 | 398s |
-| 2026-12-18 16:13:41 | `deltacipta` | 169.224.*.* | 5 | 368s |
-| 2026-12-18 16:13:40 | `deltasakti` | 51.241.*.* | 5 | 673s |
-| 2026-12-18 16:12:42 | `terataijaya` | 102.100.*.* | 5 | 55s |
-| 2026-12-18 16:12:38 | `terataiperwira` | 41.138.*.* | 5 | 106s |
-| 2026-12-18 16:12:08 | `wahidgemilang` | 142.173.*.* | 5 | 581s |
-| 2026-12-18 16:11:57 | `voyagerbishop` | 124.6.*.* | 5 | 137s |
-| 2026-12-18 16:10:49 | `savanakokoh` | 162.0.*.* | 5 | 87s |
-| 2026-12-18 16:10:37 | `voyagerchapman` | 102.31.*.* | 5 | 49s |
-| 2026-12-18 16:10:14 | `wahidperwira` | 103.61.*.* | 5 | 179s |
-| 2026-12-18 16:09:35 | `tri15persib` | 5.1.*.* | 5 | 302s |
-| 2026-12-18 16:08:41 | `zenithfletcher` | 103.100.*.* | 5 | 310s |
-| 2026-12-18 16:08:41 | `rimbacahaya` | 86.217.*.* | 5 | 117s |
-| 2026-12-18 16:08:00 | `tulipmustika` | 152.0.*.* | 5 | 79s |
-| 2026-12-18 16:07:56 | `tundramandiri` | 92.113.*.* | 5 | 254s |
-| 2026-12-18 16:07:26 | `verteidigerbecker` | 178.95.*.* | 5 | 220s |
-| 2026-12-18 16:07:26 | `tulipindah` | 152.32.*.* | 5 | 50s |
-| 2026-12-18 16:05:21 | `zihao26tan` | 213.204.*.* | 5 | 173s |
-| 2026-12-18 16:05:12 | `waletcahaya` | 14.191.*.* | 5 | 162s |
-| 2026-12-18 16:04:24 | `wisanggenipengawal` | 105.102.*.* | 5 | 116s |
-| 2026-12-17 21:43:05 | `marshalporter` | 188.64.*.* | 5 | 385s |
-| 2026-12-17 21:42:42 | `pfeilbrand` | 12.104.*.* | 5 | 312s |
-| 2026-12-17 21:40:04 | `bonjolpengawal` | 88.241.*.* | 5 | 2463s |
-| 2026-12-17 21:37:21 | `titanng` | 161.0.*.* | 5 | 3307s |
-| 2026-12-17 21:37:14 | `summitong` | 113.184.*.* | 5 | 662s |
-| 2026-12-17 21:36:27 | `sturmherzog` | 79.150.*.* | 5 | 1526s |
-| 2026-12-17 21:36:08 | `konignele` | 179.5.*.* | 5 | 1419s |
-| 2026-12-17 21:26:00 | `buyasinggasana` | 103.190.*.* | 5 | 2651s |
-| 2026-12-17 21:20:24 | `rendrapersada` | 82.24.*.* | 5 | 2178s |
-| 2026-12-17 21:17:35 | `entdeckerbrand` | 103.126.*.* | 5 | 1431s |
-| 2026-12-17 21:16:17 | `anoadewatapengawal` | 175.29.*.* | 5 | 1480s |
-| 2026-12-17 21:12:02 | `sutomoagung` | 5.62.*.* | 5 | 5332s |
-| 2026-12-17 21:10:37 | `falconchapman` | 78.190.*.* | 5 | 888s |
-| 2026-12-17 21:04:30 | `kuehnweber` | 92.38.*.* | 5 | 435s |
-| 2026-12-17 20:59:11 | `soekarnomerdeka` | 2.185.*.* | 5 | 839s |
-| 2026-12-17 20:58:50 | `commandermakmur` | 84.54.*.* | 5 | 2965s |
-| 2026-12-17 20:57:00 | `apexyeoh` | 84.75.*.* | 5 | 4230s |
-| 2026-12-17 20:55:36 | `blakeparker` | 116.90.*.* | 5 | 773s |
-| 2026-12-17 20:53:26 | `falconmercer` | 75.152.*.* | 5 | 293s |
-| 2026-12-17 20:51:18 | `directorutama` | 14.191.*.* | 5 | 2179s |
-| 2026-12-17 20:48:49 | `vanguardbishop` | 105.155.*.* | 5 | 487s |
-| 2026-12-17 20:48:21 | `badakkencanaperisai` | 117.5.*.* | 5 | 1906s |
-| 2026-12-17 20:48:19 | `mariaopel` | 217.69.*.* | 5 | 3648s |
-| 2026-12-17 20:45:00 | `beschuetzerbecker` | 59.153.*.* | 5 | 2238s |
-| 2026-12-17 20:43:49 | `ayusaputra` | 107.133.*.* | 5 | 724s |
-| 2026-12-17 20:42:31 | `sovereignlee` | 168.151.*.* | 5 | 3779s |
-| 2026-12-17 20:42:03 | `sudirmanperisai` | 190.98.*.* | 5 | 916s |
-| 2026-12-17 20:41:37 | `sturmfischer` | 72.56.*.* | 5 | 1312s |
-| 2026-12-17 20:41:34 | `victorialakers` | 94.98.*.* | 5 | 1896s |
-| 2026-12-17 20:40:29 | `rachel34kranji` | 78.173.*.* | 5 | 208s |
-| 2026-12-17 20:36:06 | `commanderwawasan` | 95.58.*.* | 5 | 1011s |
-| 2026-12-17 20:36:01 | `habichtbaron` | 165.120.*.* | 5 | 470s |
-| 2026-12-17 20:32:51 | `elitebestari` | 185.6.*.* | 5 | 3401s |
-| 2026-12-17 20:31:34 | `lucasalaska` | 136.158.*.* | 5 | 2470s |
-| 2026-12-17 20:27:59 | `easton63hawaii` | 197.114.*.* | 5 | 85s |
-| 2026-12-17 20:27:07 | `falconmakmur` | 79.117.*.* | 5 | 393s |
-| 2026-12-17 20:26:34 | `ayu13santoso` | 103.161.*.* | 5 | 309s |
-| 2026-12-17 20:26:22 | `sebastianhirsch72` | 171.234.*.* | 5 | 361s |
-| 2026-12-17 20:24:57 | `adipatimahkota` | 217.66.*.* | 5 | 403s |
-| 2026-12-17 20:22:49 | `souveraenwagner` | 168.194.*.* | 5 | 306s |
-| 2026-12-17 20:20:22 | `sutomogemilang` | 196.119.*.* | 5 | 291s |
-| 2026-12-17 20:20:10 | `kresnaabadi` | 171.224.*.* | 5 | 237s |
-| 2026-12-17 20:19:33 | `lioncitysejahtera` | 103.231.*.* | 5 | 61s |
-| 2026-12-17 20:19:00 | `direktorneumann` | 14.175.*.* | 5 | 65s |
-| 2026-12-17 20:18:19 | `scheitelkaiser` | 190.233.*.* | 5 | 2168s |
-| 2026-12-17 20:18:13 | `emily47dallas` | 174.80.*.* | 5 | 305s |
-| 2026-12-17 20:18:02 | `kijangkencanadigdaya` | 103.231.*.* | 5 | 410s |
-| 2026-12-17 20:17:43 | `crestbestari` | 103.162.*.* | 5 | 625s |
-| 2026-12-17 20:17:31 | `ariefhidayatdb` | 181.196.*.* | 5 | 121s |
-| 2026-12-17 20:16:23 | `orionwawasan` | 102.41.*.* | 5 | 130s |
-| 2026-12-17 20:16:22 | `soekarnoberdaulat` | 81.99.*.* | 5 | 230s |
-| 2026-12-17 20:16:01 | `generalsutton` | 45.252.*.* | 5 | 2075s |
-| 2026-12-17 20:15:19 | `sigmamakmur` | 66.117.*.* | 5 | 2608s |
-| 2026-12-17 20:15:18 | `forschermeier` | 186.98.*.* | 5 | 1223s |
-| 2026-12-17 20:14:47 | `indra11durian` | 79.176.*.* | 5 | 2239s |
-| 2026-12-17 20:14:02 | `junhaoyow` | 62.16.*.* | 5 | 2211s |
-| 2026-12-17 20:12:58 | `polarisbestari` | 88.230.*.* | 5 | 2215s |
-| 2026-12-17 20:12:20 | `keppelmerdeka` | 88.223.*.* | 5 | 2152s |
-| 2026-12-17 20:11:00 | `pioneerharding` | 151.236.*.* | 5 | 604s |
-| 2026-12-17 20:09:46 | `oliviacampbell` | 14.174.*.* | 5 | 83s |
-| 2026-12-17 20:09:13 | `cutnyakabadi` | 180.242.*.* | 5 | 35s |
-| 2026-12-17 20:08:27 | `nexusyeoh` | 5.178.*.* | 5 | 511s |
-| 2026-12-17 20:08:13 | `katharinaweber56` | 103.137.*.* | 5 | 1598s |
-| 2026-12-17 20:07:31 | `erdbeereniklas` | 178.51.*.* | 5 | 1064s |
-| 2026-12-17 20:07:05 | `juliankranji23` | 82.13.*.* | 5 | 668s |
-| 2026-12-17 20:00:43 | `antarejapengawal` | 185.51.*.* | 5 | 786s |
-| 2026-12-17 19:59:44 | `falkefischer` | 103.126.*.* | 5 | 635s |
-| 2026-12-17 19:55:46 | `eaglegoh` | 86.38.*.* | 5 | 2087s |
-| 2026-12-17 19:54:43 | `falconporter` | 36.255.*.* | 5 | 999s |
-| 2026-12-17 19:50:11 | `seankmarina79` | 95.7.*.* | 5 | 703s |
-| 2026-12-17 19:49:36 | `adlerblickbrand` | 134.19.*.* | 5 | 745s |
-| 2026-12-17 19:48:57 | `patriotrhodes` | 141.179.*.* | 5 | 1284s |
-| 2026-12-17 19:47:24 | `budi39kurniawan` | 14.225.*.* | 5 | 474s |
-| 2026-12-17 19:47:17 | `rangerbradford` | 170.124.*.* | 5 | 305s |
-| 2026-12-17 19:46:17 | `wardenmorrison` | 144.48.*.* | 5 | 619s |
-| 2026-12-17 19:42:55 | `pioneerteo` | 178.237.*.* | 5 | 193s |
-| 2026-12-17 19:42:01 | `mochtarlubisperkasa` | 92.115.*.* | 5 | 880s |
-| 2026-12-17 19:41:58 | `paul40munchen` | 14.225.*.* | 5 | 1092s |
-| 2026-12-17 19:41:23 | `septiankurniawan` | 170.124.*.* | 5 | 2015s |
-| 2026-12-17 19:41:15 | `xeniarizky` | 38.255.*.* | 5 | 120s |
-| 2026-12-17 19:39:30 | `mochtarlubisperwira` | 42.116.*.* | 5 | 465s |
-| 2026-12-17 19:39:20 | `merlionwawasan` | 123.192.*.* | 5 | 731s |
-| 2026-12-17 19:39:15 | `pioneersinclair` | 95.35.*.* | 5 | 135s |
-| 2026-12-17 19:39:02 | `isaaccampbell` | 189.28.*.* | 5 | 316s |
-| 2026-12-17 19:38:58 | `ritterneumann` | 168.151.*.* | 5 | 2666s |
-| 2026-12-17 19:38:16 | `feuerschmidt` | 122.8.*.* | 5 | 1844s |
-| 2026-12-17 19:37:53 | `eliteabadi` | 38.68.*.* | 5 | 71s |
-| 2026-12-17 19:37:16 | `feuermueller` | 88.253.*.* | 5 | 739s |
-| 2026-12-17 19:36:58 | `arjunapersada` | 14.225.*.* | 5 | 810s |
-| 2026-12-17 19:36:57 | `silveradomason` | 142.173.*.* | 5 | 250s |
-| 2026-12-17 19:36:48 | `citragaruda` | 178.94.*.* | 5 | 2729s |
-| 2026-12-17 19:36:28 | `kijangkencanapembina` | 51.36.*.* | 5 | 2049s |
-| 2026-12-17 19:36:17 | `adipatiluhur` | 57.134.*.* | 5 | 313s |
-| 2026-12-17 19:35:58 | `aubreypanther` | 88.216.*.* | 5 | 290s |
-| 2026-12-17 19:35:51 | `bantengwiraksatria` | 80.2.*.* | 5 | 367s |
-| 2026-12-17 19:35:46 | `falconcahaya` | 180.148.*.* | 5 | 190s |
-| 2026-12-17 19:33:34 | `kainovena` | 99.237.*.* | 5 | 115s |
-| 2026-12-17 19:32:35 | `dewantaraksatria` | 14.192.*.* | 5 | 698s |
-| 2026-12-17 19:32:22 | `habichtritter` | 86.2.*.* | 5 | 346s |
-| 2026-12-17 19:31:39 | `cooperfalconf0` | 212.69.*.* | 5 | 706s |
-| 2026-12-17 19:31:34 | `mingdurianbf` | 46.203.*.* | 5 | 2481s |
-| 2026-12-17 19:31:27 | `singacheng` | 45.252.*.* | 5 | 2976s |
-| 2026-12-17 19:30:57 | `emma19bayern` | 103.106.*.* | 5 | 707s |
-| 2026-12-17 19:30:52 | `cutnyakperkasa` | 23.131.*.* | 5 | 287s |
-| 2026-12-17 19:29:32 | `eaglechapman` | 207.71.*.* | 5 | 351s |
-| 2026-12-17 19:27:21 | `commandercrawford` | 157.100.*.* | 5 | 949s |
-| 2026-12-17 19:27:06 | `zenithharmoni` | 168.0.*.* | 5 | 817s |
-| 2026-12-17 19:26:58 | `kaisersbauer` | 27.34.*.* | 5 | 143s |
-| 2026-12-17 19:26:25 | `yutoh32` | 156.209.*.* | 5 | 756s |
-| 2026-12-17 19:25:54 | `founderong` | 153.67.*.* | 5 | 1056s |
-| 2026-12-17 19:24:46 | `championthornton` | 190.130.*.* | 5 | 94s |
-| 2026-12-17 19:24:23 | `dortmundjakob` | 142.173.*.* | 5 | 1900s |
-| 2026-12-17 19:23:34 | `captainbriggs` | 143.14.*.* | 5 | 2716s |
-| 2026-12-17 19:23:29 | `jakobbayern26` | 82.27.*.* | 5 | 305s |
-| 2026-12-17 19:23:16 | `maramispedang` | 38.171.*.* | 5 | 1555s |
-| 2026-12-17 19:23:00 | `victoriapatriots13` | 188.49.*.* | 5 | 32s |
-| 2026-12-17 19:22:16 | `kaiserskoenig` | 103.114.*.* | 5 | 2115s |
-| 2026-12-17 19:20:46 | `pioneersentosa` | 202.159.*.* | 5 | 2544s |
-| 2026-12-17 19:20:45 | `anita19xenia` | 92.113.*.* | 5 | 2518s |
-| 2026-12-17 19:19:41 | `beaconng` | 37.236.*.* | 5 | 60s |
-| 2026-12-17 19:18:57 | `aurorasejahtera` | 77.75.*.* | 5 | 134s |
-| 2026-12-17 19:18:28 | `declanbronco05` | 103.98.*.* | 5 | 56s |
-| 2026-12-17 19:18:12 | `waechterlang` | 103.166.*.* | 5 | 176s |
-| 2026-12-17 19:17:20 | `adityakomodo` | 88.167.*.* | 5 | 190s |
-| 2026-12-17 19:16:32 | `novenaalyssa` | 14.191.*.* | 5 | 2246s |
-| 2026-12-17 19:15:04 | `bayukomodo` | 200.13.*.* | 5 | 2125s |
-| 2026-12-17 19:13:58 | `patriotcrawford` | 178.83.*.* | 5 | 562s |
-| 2026-12-17 19:13:37 | `sentinelprescott` | 81.213.*.* | 5 | 948s |
-| 2026-12-17 19:13:18 | `falconthornton` | 103.72.*.* | 5 | 278s |
-| 2026-12-17 19:11:20 | `adipatimulia` | 196.189.*.* | 5 | 113s |
-| 2026-12-17 19:09:14 | `spitzebrand` | 139.171.*.* | 5 | 230s |
-| 2026-12-17 19:08:27 | `changigoh` | 16.112.*.* | 5 | 320s |
-| 2026-12-17 19:08:04 | `colonelporter` | 180.251.*.* | 5 | 563s |
-| 2026-12-17 19:07:36 | `evelynalaska` | 188.113.*.* | 5 | 100s |
-| 2026-12-17 19:07:20 | `beschuetzerneumann` | 14.225.*.* | 5 | 419s |
-| 2026-12-17 19:05:41 | `phoenixcemerlang` | 149.140.*.* | 5 | 663s |
-| 2026-12-17 19:05:13 | `elangperkasamahkota` | 103.110.*.* | 5 | 1611s |
-| 2026-12-17 19:04:25 | `darrenwoodlands` | 116.98.*.* | 5 | 116s |
-| 2026-12-17 19:02:54 | `finnaudi` | 113.163.*.* | 5 | 97s |
-| 2026-12-17 19:02:17 | `jonaskonig92` | 98.6.*.* | 5 | 1338s |
-| 2026-12-17 19:02:04 | `freiburgjan` | 100.14.*.* | 5 | 107s |
-| 2026-12-17 19:01:06 | `gatotkacasinggasana` | 95.56.*.* | 5 | 357s |
-| 2026-12-17 19:00:06 | `starkschroeder` | 88.239.*.* | 5 | 433s |
-| 2026-12-17 19:00:05 | `jacksoncampbell20` | 77.239.*.* | 5 | 233s |
-| 2026-12-17 18:58:28 | `singajaya` | 58.65.*.* | 5 | 187s |
-| 2026-12-17 18:57:37 | `bayernida` | 51.36.*.* | 5 | 1139s |
-| 2026-12-17 18:57:09 | `franziskawolf47` | 5.163.*.* | 5 | 107s |
-| 2026-12-17 18:56:00 | `arifsaputra61` | 37.142.*.* | 5 | 407s |
-| 2026-12-17 18:55:09 | `striderprescott` | 78.193.*.* | 5 | 708s |
-| 2026-12-17 18:55:07 | `zenithmegah` | 78.176.*.* | 5 | 698s |
-| 2026-12-17 18:54:54 | `hueterzimmermann` | 102.218.*.* | 5 | 753s |
-| 2026-12-17 18:54:26 | `maramisluhur` | 103.38.*.* | 5 | 417s |
-| 2026-12-17 18:54:20 | `ministergoh` | 103.226.*.* | 5 | 459s |
-| 2026-12-17 18:52:40 | `justicethornton` | 5.175.*.* | 5 | 804s |
-| 2026-12-17 18:52:31 | `aidenchiefs40` | 144.79.*.* | 5 | 780s |
-| 2026-12-17 18:51:07 | `gabriel64apple` | 103.136.*.* | 5 | 241s |
-| 2026-12-17 18:50:01 | `tapferschwarz` | 105.159.*.* | 5 | 591s |

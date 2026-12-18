@@ -1,9 +1,13 @@
-# Faucet 9
+# Faucet 9 - Detail
 
-**0 / 1000** wallet sudah claim (0.0%)
+```
+Total   : 1000 wallet
+Sukses  : 0
+Sisa    : 1000
+Progress: [░░░░░░░░░░░░░░░░░░░░] 0.0%
+```
 
 
-## Riwayat Claim
+---
+*Auto-generated*
 
-| Waktu | Nama | IP | FLOP | Durasi |
-|:---|:---|:---|:---:|:---:|
