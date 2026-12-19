@@ -1,6 +1,6 @@
 # FLOP Faucet Testnet - Live Log
 
-> Update terakhir: **2026-12-19 18:22:04** WIB
+> Update terakhir: **2026-12-19 18:22:26** WIB
 
 ## Ringkasan
 
@@ -146,7 +146,7 @@ Progress      : [██░░░░░░░░░░░░░░░░░░░
 | 113 | **F5** | `abdumalikedolo` | `5DKCBttwF4...JEL9Rt` | 5 | - | 2026-12-18 10:41:57 | 1h49m |
 | 114 | **F1** | `abimanyudigdaya` | `5C8wYeTnk1...3yzPbU` | 5 | 2.79932 | 2026-12-18 10:38:49 | 41m18s |
 | 115 | **F2** | `blitzvogel` | `5GHhRkFJBr...vpkWta` | 5 | - | 2026-12-18 10:33:06 | 49m51s |
-| 116 | **F2** | `blitzfischer` | `5E9WiHJb6u...JvJpwU` | 5 | - | 2026-12-18 10:26:57 | 12m7s |
+| 116 | **F2** | `blitzfischer` | `5E9WiHJb6u...JvJpwU` | 5 | 0 | 2026-12-18 10:26:57 | 12m7s |
 | 117 | **F4** | `terebugeorgalas` | `5GeGf1tBWa...GzFECj` | 5 | - | 2026-12-18 10:22:07 | 54m36s |
 | 118 | **F3** | `spilarovacisterna` | `5C8Sw63wab...KKobLu` | 5 | - | 2026-12-18 07:39:02 | 8m22s |
 | 119 | **F5** | `namonuitonolty` | `5GepUr92C8...SUiU22` | 5 | - | 2026-12-18 07:37:18 | 18m5s |
@@ -370,7 +370,7 @@ Progress      : [██░░░░░░░░░░░░░░░░░░░
 | 337 | **F1** | `adlerblickwolf` | `5DnbMFsXD8...mHegbU` | 5 | 5 | 2026-12-18 03:16:59 | 23m19s |
 | 338 | **F2** | `beaconprescott` | `5Dz9b8qjPu...AqzfR2` | 5 | - | 2026-12-18 03:16:42 | 44m2s |
 | 339 | **F7** | `nugrohokiunum` | `5EmZ4mGCai...KfrGrc` | 5 | - | 2026-12-18 03:15:11 | 41m51s |
-| 340 | **F2** | `bimamakmur` | `5HX7JHsExw...CWtu4X` | 5 | - | 2026-12-18 03:14:59 | 41m58s |
+| 340 | **F2** | `bimamakmur` | `5HX7JHsExw...CWtu4X` | 5 | 0 | 2026-12-18 03:14:59 | 41m58s |
 | 341 | **F6** | `epiegbadebo` | `5FZb8ExNwz...Cr1YS3` | 5 | - | 2026-12-18 03:13:59 | 15m53s |
 | 342 | **F1** | `anoadewatakeris` | `5Caokys1w3...jfk2aC` | 5 | 5 | 2026-12-18 03:13:25 | 16m26s |
 | 343 | **F1** | `apexunggul` | `5DxrpehZK6...8NEiFH` | 5 | 5 | 2026-12-18 03:13:08 | 40m34s |
