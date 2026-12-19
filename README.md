@@ -1,6 +1,6 @@
 # FLOP Faucet Testnet - Live Log
 
-> Update terakhir: **2026-12-19 16:28:12** WIB
+> Update terakhir: **2026-12-19 16:59:07** WIB
 
 ## Ringkasan
 
@@ -124,7 +124,7 @@ Progress      : [██░░░░░░░░░░░░░░░░░░░
 | 91 | **F1** | `aremayusuf` | `5CeXKqUuUu...xV9EkZ` | 5 | - | 2026-12-18 12:10:18 | 18m29s |
 | 92 | **F3** | `cooperseattle19` | `5DSvTrBJVZ...QRpEgZ` | 5 | - | 2026-12-18 12:10:06 | 1h15m |
 | 93 | **F1** | `apexfoster` | `5DtwgefdYG...D41Kub` | 5 | - | 2026-12-18 12:07:11 | 14m0s |
-| 94 | **F1** | `antarejabenteng` | `5CmYy1gRMK...QTfKkm` | 5 | - | 2026-12-18 12:04:10 | 13m7s |
+| 94 | **F1** | `antarejabenteng` | `5CmYy1gRMK...QTfKkm` | 5 | 5 | 2026-12-18 12:04:10 | 13m7s |
 | 95 | **F1** | `aarontoyota32` | `5CcDdaytyt...GmrnTZ` | 5 | - | 2026-12-18 12:02:30 | 1h11m |
 | 96 | **F5** | `herzogsrichter` | `5FfNLB7dMo...BdL5a8` | 5 | - | 2026-12-18 11:54:57 | 12m1s |
 | 97 | **F3** | `donnerzimmermann` | `5ChPxF7RtQ...t4jhbM` | 5 | - | 2026-12-18 11:53:45 | 50m43s |
@@ -203,7 +203,7 @@ Progress      : [██░░░░░░░░░░░░░░░░░░░
 | 170 | **F4** | `explorerporter` | `5CY7AqVNg2...RxHDz4` | 5 | - | 2026-12-18 06:39:13 | 19m31s |
 | 171 | **F6** | `lioncityharmoni` | `5D53n4XKg5...311nkL` | 5 | - | 2026-12-18 06:38:21 | 34m23s |
 | 172 | **F6** | `kuppebaron` | `5ERiFzx6Eu...qYMb3n` | 5 | - | 2026-12-18 06:36:42 | 1h2m |
-| 173 | **F2** | `bentleyredsox95` | `5EnDZVp89k...R2speb` | 5 | - | 2026-12-18 06:33:40 | 10m49s |
+| 173 | **F2** | `bentleyredsox95` | `5EnDZVp89k...R2speb` | 5 | 0 | 2026-12-18 06:33:40 | 10m49s |
 | 174 | **F4** | `gipfelkoenig` | `5HK1hray8K...HUwmuK` | 5 | - | 2026-12-18 06:33:32 | 22m39s |
 | 175 | **F7** | `marshalharding` | `5FGq6iH5V5...VthM35` | 5 | - | 2026-12-18 06:28:14 | 2h11m |
 | 176 | **F5** | `harimauandalasperkasa` | `5EtEQjmvrS...vHMHD6` | 5 | - | 2026-12-18 06:27:59 | 8m57s |
@@ -237,7 +237,7 @@ Progress      : [██░░░░░░░░░░░░░░░░░░░
 | 204 | **F6** | `long41woodlands` | `5HSyDUAhdw...eg7Wje` | 5 | - | 2026-12-18 05:59:13 | 43m36s |
 | 205 | **F2** | `blakephoenix26` | `5HjNGbhXrB...gKgMTR` | 5 | - | 2026-12-18 05:58:55 | 8m1s |
 | 206 | **F3** | `damarbarito` | `5ErnxrgdC4...47UpGw` | 5 | - | 2026-12-18 05:58:15 | 8m52s |
-| 207 | **F1** | `adlerblickkoch` | `5FKXQJ6pMh...zNGjuC` | 5 | - | 2026-12-18 05:58:14 | 1h18m |
+| 207 | **F1** | `adlerblickkoch` | `5FKXQJ6pMh...zNGjuC` | 5 | 5 | 2026-12-18 05:58:14 | 1h18m |
 | 208 | **F4** | `falconlim` | `5CQSTbCe3E...iYyZg5` | 5 | - | 2026-12-18 05:57:12 | 31m59s |
 | 209 | **F3** | `denisehonda` | `5FH18RGmA4...Uouia4` | 5 | - | 2026-12-18 05:55:51 | 15m52s |
 | 210 | **F4** | `falkeschroeder` | `5GadoWPZTu...tRXgyN` | 5 | - | 2026-12-18 05:55:08 | 18m34s |
@@ -336,7 +336,7 @@ Progress      : [██░░░░░░░░░░░░░░░░░░░
 | 303 | **F4** | `eaglehuntington` | `5HKSPqafof...AQrsfd` | 5 | - | 2026-12-18 03:55:50 | 13m57s |
 | 304 | **F6** | `laksamanaksatria` | `5CFPZgbVeH...sTuHqY` | 5 | - | 2026-12-18 03:55:03 | 50m4s |
 | 305 | **F3** | `daryltampinescc` | `5HETu9oZy4...arQZQj` | 5 | - | 2026-12-18 03:54:03 | 1h2m |
-| 306 | **F1** | `agungcelebesaa` | `5FjvEZby7L...Ma6RXD` | 5 | 5 | 2026-12-18 03:53:05 | 8m40s |
+| 306 | **F1** | `agungcelebesaa` | `5FjvEZby7L...Ma6RXD` | 5 | - | 2026-12-18 03:53:05 | 8m40s |
 | 307 | **F4** | `falkeschwarz` | `5FPVTKcsbx...Vt9JxB` | 5 | - | 2026-12-18 03:51:57 | 12m37s |
 | 308 | **F3** | `charlottestuttgartca` | `5DWfqzPYkd...Pc6MQe` | 5 | - | 2026-12-18 03:51:40 | 27m26s |
 | 309 | **F4** | `falkenaugeschwarz` | `5GgVgdjNPb...QTsjch` | 5 | - | 2026-12-18 03:51:36 | 34m41s |
@@ -358,7 +358,7 @@ Progress      : [██░░░░░░░░░░░░░░░░░░░
 | 325 | **F5** | `hauptmannlang` | `5DhUxJx5zG...bmrEeD` | 5 | - | 2026-12-18 03:27:30 | 35m37s |
 | 326 | **F5** | `joannetanf0` | `5HCAhgWBos...SWf29Z` | 5 | - | 2026-12-18 03:25:03 | 13m2s |
 | 327 | **F4** | `generalharmoni` | `5H2H7n6G4S...wtkmaf` | 5 | - | 2026-12-18 03:23:58 | 8m42s |
-| 328 | **F2** | `blitzkoch` | `5FH6owWkcV...9QWLpt` | 5 | - | 2026-12-18 03:23:53 | 30m17s |
+| 328 | **F2** | `blitzkoch` | `5FH6owWkcV...9QWLpt` | 5 | 0 | 2026-12-18 03:23:53 | 30m17s |
 | 329 | **F3** | `cartercorvette84` | `5FE65nkABZ...rdBo5y` | 5 | - | 2026-12-18 03:22:06 | 8m41s |
 | 330 | **F2** | `bantengwiramulia` | `5DJp9MuxKD...EU6Lxc` | 5 | - | 2026-12-18 03:21:15 | 10m2s |
 | 331 | **F3** | `chase26parker` | `5D6VSMFrph...6N7ypc` | 5 | - | 2026-12-18 03:18:41 | 18m54s |
@@ -366,7 +366,7 @@ Progress      : [██░░░░░░░░░░░░░░░░░░░
 | 333 | **F5** | `julianaudi40` | `5GnMFBW5fx...4gNcKZ` | 5 | - | 2026-12-18 03:18:33 | 11m16s |
 | 334 | **F1** | `apfelmathilda` | `5CLd1VSgYT...N8jHYH` | 5 | - | 2026-12-18 03:18:14 | 16m39s |
 | 335 | **F3** | `cherrychloe` | `5Fpe6yZ6Gi...vox6aS` | 5 | - | 2026-12-18 03:18:12 | 12m20s |
-| 336 | **F1** | `adlerblickwolf` | `5DnbMFsXD8...mHegbU` | 5 | 5 | 2026-12-18 03:16:59 | 23m19s |
+| 336 | **F1** | `adlerblickwolf` | `5DnbMFsXD8...mHegbU` | 5 | - | 2026-12-18 03:16:59 | 23m19s |
 | 337 | **F2** | `beaconprescott` | `5Dz9b8qjPu...AqzfR2` | 5 | 0 | 2026-12-18 03:16:42 | 44m2s |
 | 338 | **F7** | `marshalfletcher` | `5EmZ4mGCai...KfrGrc` | 5 | - | 2026-12-18 03:15:11 | 41m51s |
 | 339 | **F2** | `bimamakmur` | `5HX7JHsExw...CWtu4X` | 5 | - | 2026-12-18 03:14:59 | 41m58s |
@@ -401,7 +401,7 @@ Progress      : [██░░░░░░░░░░░░░░░░░░░
 | 368 | **F4** | `governorcarrington` | `5EDn9FMHRa...oYLb6N` | 5 | - | 2026-12-18 02:43:55 | 11m14s |
 | 369 | **F4** | `eagleolivia` | `5EBm8pXG5u...kCmmYw` | 5 | - | 2026-12-18 02:43:24 | 10m30s |
 | 370 | **F4** | `frontierwarren` | `5D93yE3H2E...AgTUfy` | 5 | - | 2026-12-18 02:43:22 | 10m44s |
-| 371 | **F2** | `baermarlene` | `5CG9DXSMHb...k576V2` | 5 | - | 2026-12-18 02:43:17 | 10m27s |
+| 371 | **F2** | `baermarlene` | `5CG9DXSMHb...k576V2` | 5 | 0 | 2026-12-18 02:43:17 | 10m27s |
 | 372 | **F4** | `entdeckerzimmermann` | `5FaTxHx81h...Eok3sW` | 5 | - | 2026-12-18 01:13:18 | 9m41s |
 | 373 | **F4** | `fabian52audi` | `5D2qznnHzX...ZHS6Tw` | 5 | - | 2026-12-18 01:13:12 | 9m17s |
 | 374 | **F3** | `condorthornton` | `5HdEJ2dPkW...hcNTHf` | 5 | - | 2026-12-18 01:12:01 | 8m17s |
@@ -489,7 +489,7 @@ Progress      : [██░░░░░░░░░░░░░░░░░░░
 | 456 | **F7** | `mariaopel` | `5FmnacU7q1...3ah28n` | 5 | - | 2026-12-17 20:48:19 | 1h0m |
 | 457 | **F11** | `mariaopel` | `-` | 5 | - | 2026-12-17 20:48:19 | 1h0m |
 | 458 | **F1** | `beschuetzerbecker` | `-` | 5 | - | 2026-12-17 20:45:00 | 37m18s |
-| 459 | **F2** | `beschuetzerbecker` | `5CPFCiezj8...T7DyMe` | 5 | - | 2026-12-17 20:45:00 | 37m18s |
+| 459 | **F2** | `beschuetzerbecker` | `5CPFCiezj8...T7DyMe` | 5 | 0 | 2026-12-17 20:45:00 | 37m18s |
 | 460 | **F11** | `beschuetzerbecker` | `-` | 5 | - | 2026-12-17 20:45:00 | 37m18s |
 | 461 | **F1** | `ayusaputra` | `5HkLApB1KC...F8SnFC` | 5 | - | 2026-12-17 20:43:49 | 12m4s |
 | 462 | **F2** | `ayusaputra` | `-` | 5 | - | 2026-12-17 20:43:49 | 12m4s |
@@ -826,7 +826,7 @@ Progress      : [██░░░░░░░░░░░░░░░░░░░
 | 793 | **F1** | `beaconng` | `-` | 5 | - | 2026-12-17 19:19:41 | 1m0s |
 | 794 | **F2** | `beaconng` | `5Em5fvDn4W...qCw63k` | 5 | - | 2026-12-17 19:19:41 | 1m0s |
 | 795 | **F11** | `beaconng` | `-` | 5 | - | 2026-12-17 19:19:41 | 1m0s |
-| 796 | **F1** | `aurorasejahtera` | `5G5GVMoMrd...3s4J1c` | 5 | - | 2026-12-17 19:18:57 | 2m14s |
+| 796 | **F1** | `aurorasejahtera` | `5G5GVMoMrd...3s4J1c` | 5 | 5 | 2026-12-17 19:18:57 | 2m14s |
 | 797 | **F2** | `aurorasejahtera` | `-` | 5 | - | 2026-12-17 19:18:57 | 2m14s |
 | 798 | **F11** | `aurorasejahtera` | `-` | 5 | - | 2026-12-17 19:18:57 | 2m14s |
 | 799 | **F1** | `declanbronco05` | `-` | 5 | - | 2026-12-17 19:18:28 | 0m56s |
@@ -855,7 +855,7 @@ Progress      : [██░░░░░░░░░░░░░░░░░░░
 | 822 | **F2** | `falconthornton` | `-` | 5 | - | 2026-12-17 19:13:18 | 4m38s |
 | 823 | **F4** | `falconthornton` | `5DRHeNNNCp...WfXBi8` | 5 | - | 2026-12-17 19:13:18 | 4m38s |
 | 824 | **F11** | `falconthornton` | `-` | 5 | - | 2026-12-17 19:13:18 | 4m38s |
-| 825 | **F1** | `adipatimulia` | `5ChRWZdpgk...EF8Zay` | 5 | - | 2026-12-17 19:11:20 | 1m53s |
+| 825 | **F1** | `adipatimulia` | `5ChRWZdpgk...EF8Zay` | 5 | 5 | 2026-12-17 19:11:20 | 1m53s |
 | 826 | **F2** | `adipatimulia` | `-` | 5 | - | 2026-12-17 19:11:20 | 1m53s |
 | 827 | **F11** | `adipatimulia` | `-` | 5 | - | 2026-12-17 19:11:20 | 1m53s |
 | 828 | **F1** | `spitzebrand` | `-` | 5 | - | 2026-12-17 19:09:14 | 3m50s |
@@ -980,7 +980,7 @@ Progress      : [██░░░░░░░░░░░░░░░░░░░
 | 947 | **F5** | `haris99avanza` | `5EXhTNgs2x...WpxjPR` | 5 | - | 2026-12-17 18:44:14 | 5m41s |
 | 948 | **F11** | `haris99avanza` | `-` | 5 | - | 2026-12-17 18:44:14 | 5m41s |
 | 949 | **F1** | `botschafterbrand` | `-` | 5 | - | 2026-12-17 18:43:24 | 4m22s |
-| 950 | **F2** | `botschafterbrand` | `5Fgz7pgd1Z...5jryCa` | 5 | - | 2026-12-17 18:43:24 | 4m22s |
+| 950 | **F2** | `botschafterbrand` | `5Fgz7pgd1Z...5jryCa` | 5 | 0 | 2026-12-17 18:43:24 | 4m22s |
 | 951 | **F11** | `botschafterbrand` | `-` | 5 | - | 2026-12-17 18:43:24 | 4m22s |
 | 952 | **F1** | `adlerbecker` | `5DvPda2Qk5...ncL14J` | 5 | - | 2026-12-17 18:43:16 | 1m53s |
 | 953 | **F2** | `adlerbecker` | `-` | 5 | - | 2026-12-17 18:43:16 | 1m53s |
